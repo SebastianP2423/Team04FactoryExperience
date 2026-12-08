@@ -14,6 +14,8 @@ GameObject:
   - component: {fileID: 6791702653866102921}
   - component: {fileID: 6866803805339304474}
   - component: {fileID: 1033872049729979516}
+  - component: {fileID: 5892214093491401293}
+  - component: {fileID: 7131294314500530925}
   m_Layer: 0
   m_Name: BlueBox
   m_TagString: Untagged
@@ -132,7 +134,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 80
   m_CollisionDetection: 0
 --- !u!114 &1033872049729979516
 MonoBehaviour:
@@ -147,3 +149,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   boxType: 0
+--- !u!114 &5892214093491401293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7337171327686878583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae489e3db89c0c041be5f7b4e01fb6c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &7131294314500530925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7337171327686878583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfdf0039f0cc9a14499fed4c710c1a3a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  onConveyor: 1

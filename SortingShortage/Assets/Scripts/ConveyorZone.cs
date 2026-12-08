@@ -5,7 +5,7 @@ public class ConveyorZone : MonoBehaviour
     [Header("Conveyor Settings")]
     public float startingSpeed = 2f;
     public float maxSpeed = 8f;
-    public float speedIncreaseRate = 0.1f; // units per second
+    public float speedIncreaseRate = 0.1f;
 
     private float currentSpeed;
 
@@ -24,12 +24,17 @@ public class ConveyorZone : MonoBehaviour
     {
         Rigidbody rb = other.attachedRigidbody;
 
-        if (rb != null)
+        if (rb == null)
+            return;
+
+        BoxMovement movement = other.GetComponent<BoxMovement>();
+
+        if (movement != null && movement.onConveyor)
         {
             Vector3 velocity = rb.velocity;
 
-            // Conveyor moves along positive Z
-            velocity.z = currentSpeed;
+            // Move right along X axis
+            velocity.x = -currentSpeed;
 
             rb.velocity = velocity;
         }
