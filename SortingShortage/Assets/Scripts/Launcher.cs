@@ -13,17 +13,17 @@ public class Launcher : MonoBehaviour
         if (BoxSelector.selectedBox == null)
             return;
 
-        if (Input.GetKeyDown(KeyCode.Q))
+        if (Input.GetKey(KeyCode.Q))
         {
             LaunchBox(blueTarget);
         }
 
-        if (Input.GetKeyDown(KeyCode.W))
+        if (Input.GetKey(KeyCode.E))
         {
             LaunchBox(yellowTarget);
         }
 
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKey(KeyCode.W))
         {
             LaunchBox(redTarget);
         }
