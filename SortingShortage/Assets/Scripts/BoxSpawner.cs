@@ -27,7 +27,7 @@ public class BoxSpawner : MonoBehaviour
         for (int i = 0; i < boxPenaltyAmmount; i++)
         {
             SpawnBox();
-            
+            //
         }
 
 
