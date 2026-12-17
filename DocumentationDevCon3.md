@@ -44,10 +44,14 @@
 > There were two versions created for this DevCon.
 > The first version featured limited interaction between the physics objects, and as such the second version reworked the scene, the physics materials, and some scripts in order to better allow the game to fit within the "SimCade" format. 
 
+> Early Sketches: 
+![Chicken Scratch](
+
 > Version 1:
-[Insert Link]
+![Image of Version 1](https://github.com/SebastianP2423/Team04FactoryExperience/blob/PaytonTesting/SortingShortage/Assets/Screenshots/Version1TestConveyor.png) 
 
 > Version 2: 
+![Image of Version 2](https://github.com/SebastianP2423/Team04FactoryExperience/blob/PaytonTesting/SortingShortage/Assets/Screenshots/Version2TestCubevalanche.png)
 
 
 ## Citations: 
