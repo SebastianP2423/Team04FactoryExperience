@@ -62,6 +62,9 @@
 > Documentation was done by Payton, with some initial writing done by Sebastian. 
 
 > Scripting / Scene Work / Documentation by Sebastian Pineda Lanza
+
 > Documentation / Scene Work / Scripting by Payton Bontje
+
 > Asset Sourcing and Prefab Work         by Abby Butts 
+
 > Design Work				 by Simon
