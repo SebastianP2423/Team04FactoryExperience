@@ -45,7 +45,8 @@
 > The first version featured limited interaction between the physics objects, and as such the second version reworked the scene, the physics materials, and some scripts in order to better allow the game to fit within the "SimCade" format. 
 
 > Early Sketches: 
-![Chicken Scratch](
+![Chicken Scratch](https://github.com/SebastianP2423/Team04FactoryExperience/blob/PaytonTesting/SortingShortage/Assets/Screenshots/Sketch1.png)
+![Chicken Scratchier](https://github.com/SebastianP2423/Team04FactoryExperience/blob/PaytonTesting/SortingShortage/Assets/Screenshots/Sketch2.png)
 
 > Version 1:
 ![Image of Version 1](https://github.com/SebastianP2423/Team04FactoryExperience/blob/PaytonTesting/SortingShortage/Assets/Screenshots/Version1TestConveyor.png) 
