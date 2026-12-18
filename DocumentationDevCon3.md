@@ -1,5 +1,8 @@
 # [DEVCON 3: Sorting Shortage]
 
+> Video Link: 
+https://youtu.be/c7tUyXJEHGo
+
 ## Objective 
 
 > The objective of the game is to efficiently sort incoming objects moving along a conveyor belt into their correct receptacles before they reach the end of the production line. Players must maintain factory flow by preventing conveyor jams, minimizing sorting mistakes, and managing an increasing number of objects as the difficulty progresses. 
