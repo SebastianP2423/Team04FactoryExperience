@@ -6,6 +6,7 @@ public class PadZone : MonoBehaviour
     public BoxType.Type acceptedType;
 
     public ScoreManager scoreManager;
+    public BoxSpawner boxSpawner; 
 
     private void OnTriggerEnter(Collider other)
     {
@@ -25,6 +26,8 @@ public class PadZone : MonoBehaviour
             scoreManager.AddScore(-5);
 
             Debug.Log("Wrong Box!");
+            Destroy(other.gameObject);
+            boxSpawner.BoxSpawnPenalty(); // Ideally this lets us spawn boxes when a box goes into the wrong location.
         }
 
         Destroy(other.gameObject);
